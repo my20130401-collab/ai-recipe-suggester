@@ -63,4 +63,4 @@ end
 
 gem "ruby-openai"
 # ruby-openaiが内部で使うfaradayがjson 3.xに未対応のため、2系に固定する
-gem "json", "< 3"
+gem "json", "< 4"
